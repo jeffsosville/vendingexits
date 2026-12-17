@@ -8,6 +8,7 @@ export default function Footer() {
       links: [
         { label: 'Full Index', href: '/listings' },
         { label: 'Subscribe', href: '/subscribe' },
+        { label: 'ATM Routes for Sale', href: 'https://atmbrokerage.com/atm-routes-for-sale/?utm_source=vendingexits&utm_medium=referral&utm_campaign=crosssell' },
       ],
     },
     {

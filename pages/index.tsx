@@ -441,6 +441,22 @@ export default function Home({
             </ul>
           </div>
         </section>
+
+        {/* Sister site: ATM routes (same buyers, same route model) */}
+        <section className="mt-12 rounded-2xl border border-gray-200 bg-white p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h3 className="font-bold text-lg mb-1">Also looking at ATM routes?</h3>
+            <p className="text-gray-600 text-sm">
+              Our sister firm ATM Brokerage has ATM routes for sale nationwide, from a handful of machines to hundreds.
+            </p>
+          </div>
+          <a
+            href="https://atmbrokerage.com/atm-routes-for-sale/?utm_source=vendingexits&utm_medium=referral&utm_campaign=crosssell"
+            className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-amber-600 px-4 py-2 text-white font-semibold hover:bg-amber-700"
+          >
+            See ATM routes for sale →
+          </a>
+        </section>
       </main>
 
       <Footer />
