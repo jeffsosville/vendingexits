@@ -1,12 +1,9 @@
 // pages/api/unsubscribe.ts
 import type { NextApiRequest, NextApiResponse } from "next";
-import { createClient } from "@supabase/supabase-js";
-import { logConsent } from "@/lib/newsletter/subscribers";
+import { subscribersDb, logConsent } from "@/lib/newsletter/subscribers";
 
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL as string,
-  process.env.SUPABASE_SERVICE_ROLE_KEY as string
-);
+// Subscribers live in the business-listings database (SUBSCRIBERS_SUPABASE_*), not this site's main one.
+const supabase = subscribersDb();
 
 export default async function handler(
   req: NextApiRequest,
